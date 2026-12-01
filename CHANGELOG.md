@@ -1,5 +1,11 @@
 # Changelog
 
+## [1.2.12](https://github.com/archoleat/next-define-config/compare/v1.2.11...v1.2.12) (2026-12-01)
+
+### Documentation
+
+* explain Node regression test entry points ([56eb1da](https://github.com/archoleat/next-define-config/commit/56eb1da353bbe00c6f4c805967d3dfcc70086696))
+
 ## [1.2.11](https://github.com/archoleat/next-define-config/compare/v1.2.10...v1.2.11) (2026-11-09)
 
 ### Bug Fixes
