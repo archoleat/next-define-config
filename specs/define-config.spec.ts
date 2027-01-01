@@ -1,14 +1,10 @@
 import { describe, test as spec } from 'bun:test';
 import { expectTypeOf } from 'expect-type';
-
 import type { NextConfig } from 'next';
 
 import { defineConfig } from '#src/index.ts';
 
 const config = defineConfig({
-  amp: {
-    canonicalBase: '',
-  },
   assetPrefix: '',
   basePath: '',
   cacheMaxMemorySize: 1200,
@@ -16,15 +12,10 @@ const config = defineConfig({
   cleanDistDir: true,
   compress: true,
   devIndicators: {
-    buildActivity: true,
-    buildActivityPosition: 'bottom-right',
+    position: 'bottom-right',
   },
   deploymentId: '',
   distDir: '',
-  eslint: {
-    dirs: [''],
-    ignoreDuringBuilds: true,
-  },
   env: {},
   excludeDefaultMomentLocales: true,
   generateEtags: false,
